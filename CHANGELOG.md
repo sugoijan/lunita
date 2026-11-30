@@ -1,4 +1,4 @@
-## lunita 0.1.3 (unreleased)
+## lunita 0.1.3 (2026-11-30)
 
 ### Added
 
